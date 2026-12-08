@@ -91,7 +91,7 @@ export default function GeolocationCardAbstract() {
 
     const getLocation = (e) => {
 
-        navigator.geolocation.getCurrentPosition( (os, err) => {
+        navigator.geolocation.getCurrentPosition( (pos, err) => {
             if (pos) {
                 setPosition(pos)
             }
